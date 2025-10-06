@@ -1,0 +1,135 @@
+body {
+    background-image: url(bg-5.JPG);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100%;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+    
+}
+.parent-container {
+    background-image: url(bg-5.JPG);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100%;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    font-family: 'Times New Roman';
+    
+}
+#logo {
+    width: 70px;
+    height: 70px;
+    border-radius: 100%;
+}
+.menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  
+}
+.our-menu {
+    font-size: 35px;
+    font-weight: bold;
+    font-style: italic;
+    margin-bottom: 0;
+}
+.about {
+    font-size: 20px;
+}
+#discover {
+    margin-bottom: 30px;
+}
+.menu-list {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    list-style-type: none;
+    gap: 10px;
+    cursor: pointer;
+}
+li a {
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+}
+.food-list {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;      /* Ensures all cards stretch to same height */
+    justify-content: center;
+    margin-top: 10px;
+    gap: 10px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    height: 370px;             /* Fixed height for all cards */
+    min-width: 220px;
+    max-width: 260px;
+    box-sizing: border-box;
+    justify-content: flex-start;
+    align-items: stretch;
+}
+
+.card-img-top {
+    height: 160px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.card-body {
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 16px;
+}
+.one {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: start;
+    background-color: black;
+    height: 400px;
+    width: 100%;
+    border: 1px solid;
+    margin-top: 20px;
+    color: white;
+    border-color: black;
+    padding: 40px;
+    font-weight: bold;
+    font-size: 18px;
+
+}
+.details {
+    font-size: 15px;
+}
+
+@media (max-width: 600px) {
+    .our-menu {
+        font-size: 22px;
+    }
+    .food-list {
+        display: flex;
+        flex-direction: column;
+    }
+    .footer {
+        display: flex;
+        flex-direction: column;
+        height: 1200px;
+    }
+}
